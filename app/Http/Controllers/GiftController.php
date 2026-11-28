@@ -56,7 +56,7 @@ class GiftController extends Controller
 
         $reasons = config('reasons.list');
         // $unlockStart = Carbon::parse($request->session()->get('unlock_start', now()));
-        $unlockStart = Carbon::createFromFormat('Y-m-d H:i:s', '2026-11-29 17:00:00', config('app.timezone'));
+        $unlockStart = Carbon::createFromFormat('Y-m-d H:i:s', '2026-11-29 9:00:00', config('app.timezone'));
 
         // 📅 Fecha de inicio de la relación
         $startDate = Carbon::parse(config('reasons.start_date', '2024-11-29'));
